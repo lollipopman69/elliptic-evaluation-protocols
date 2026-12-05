@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+synthetic_data/
+elliptic_data/
+.ipynb_checkpoints/
